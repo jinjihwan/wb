@@ -91,72 +91,72 @@ YELP,Yelp,USD,40,2026-09-30,90,35,roic,2026-12-28,253,O,O,4,최신 TTM 일부 �
 XPEL,XPEL,USD,30,2026-09-30,90,29,roic,2026-12-28,253,O,O,0,최신 TTM 일부 미산출
 IRMD,IRADIMED,USD,40,2026-09-30,90,37,roic,2026-12-28,253,O,O,5,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
 WLDN,Willdan Group,USD,40,2026-10-02,88,37,roic,2026-12-28,252,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-EVER,EverQuote,USD,34,2026-09-30,90,33,roic,2026-12-24,251,O,X,0,최신 TTM 일부 미산출
-NSSC,NAPCO Security Technologies,USD,40,2026-09-30,90,35,"cfo,capex,fcf,roic",2026-12-24,251,O,O,0,최신 TTM 일부 미산출
-HBNC,Horizon Bancorp,USD,40,2026-09-30,90,0,,2026-12-24,251,O,O,0,
-HRTG,Heritage Insurance Holdings,USD,40,2026-09-30,90,33,,2026-12-24,251,O,O,3,과거 PER 극단치 검증 필요
-SENEA,Seneca Foods (Class A),USD,40,2026-09-26,94,25,"netIncome,cfo,capex,fcf,roe,roic",2026-12-24,251,X,X,0,최신 TTM 일부 미산출
-KRT,Karat Packaging,USD,23,2026-09-30,90,23,,2026-12-24,251,O,O,0,
-DAKT,Daktronics,USD,40,2026-10-31,59,39,"netIncome,cfo,capex,fcf,roe,roic",2026-12-24,251,X,O,6,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-ODC,Oil-Dri Corporation of America,USD,40,2026-07-31,151,39,roic,2026-12-24,251,X,O,0,최신 TTM 일부 미산출
-REPX,Riley Exploration Permian,USD,40,2026-09-30,90,0,"capex,fcf",2026-12-24,251,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-RIGL,Rigel Pharmaceuticals,USD,40,2026-09-30,90,19,"capex,fcf,roic",2026-12-24,251,O,X,0,최신 TTM 일부 미산출
-FUBO,FuboTV,USD,40,2026-09-30,90,26,roic,2026-12-24,251,X,X,0,최신 TTM 일부 미산출
-RCBC,River City Bank,,0,,,0,"netIncome,cfo,capex,fcf,roe",2026-12-24,251,X,X,0,재무 데이터 없음; 최신 TTM 일부 미산출
-OSPN,OneSpan,USD,40,2026-09-30,90,34,roic,2026-12-24,251,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-PAYS,Paysign,USD,40,2026-09-30,90,36,roic,2026-12-24,251,O,O,5,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-PXED,Phoenix Education Partners,USD,4,2026-08-31,120,4,"roe,roic",2026-12-24,251,O,X,0,최신 TTM 일부 미산출
-CLMB,Climb Global Solutions,USD,40,2026-09-30,90,13,"capex,fcf,roic",2026-12-24,251,X,O,0,최신 TTM 일부 미산출
-NRDS,NerdWallet,USD,20,2026-09-30,90,19,roic,2026-12-24,251,O,X,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-ROOT,Root,USD,25,2026-09-30,90,18,"capex,fcf",2026-12-24,251,O,X,1,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-APEI,American Public Education,USD,40,2026-09-30,90,39,,2026-12-24,251,O,O,0,
-CASS,Cass Information Systems,USD,40,2026-09-30,90,0,roic,2026-12-24,251,O,O,0,최신 TTM 일부 미산출
-JBSS,John B. Sanfilippo & Son,USD,40,2026-09-24,96,30,"netIncome,cfo,capex,fcf,roe,roic",2026-12-24,251,X,O,0,최신 TTM 일부 미산출
-CARE,Carter Bankshares,USD,23,2026-09-30,90,0,,2026-12-24,251,O,O,0,
-ZVRA,Zevra Therapeutics,USD,40,2026-09-30,90,27,,2026-12-24,251,O,X,0,
-GCBC,Greene County Bancorp,USD,40,2026-09-30,90,0,,2026-12-24,251,O,O,0,
-WEYS,Weyco Group,USD,40,2026-09-30,90,35,roic,2026-12-24,251,O,O,0,최신 TTM 일부 미산출
-IBEX,ibex,USD,17,2026-09-30,90,13,,2026-12-24,251,O,X,0,
-BSVN,Bank7,USD,33,2026-09-30,90,0,,2026-12-24,251,O,O,0,
-OBT,Orange County Bancorp,USD,22,2026-09-30,90,0,,2026-12-24,251,O,O,0,
-KOPN,Kopin,USD,40,2026-09-26,94,38,"capex,fcf,roic",2026-12-24,251,O,X,0,최신 TTM 일부 미산출
-AII,American Integrity Insurance Group,USD,7,2026-09-30,90,0,,2026-12-24,251,O,X,0,
-NRIM,Northrim BanCorp,USD,40,2026-09-30,90,0,,2026-12-24,251,O,O,0,
-SBC,SBC Medical Group Holdings,USD,18,2026-09-30,90,8,,2026-12-24,251,O,X,2,과거 PER 극단치 검증 필요
-PBYI,Puma Biotechnology,USD,40,2026-09-30,90,15,roic,2026-12-24,251,O,X,0,최신 TTM 일부 미산출
-ACIC,American Coastal Insurance,USD,40,2026-09-30,90,35,,2026-12-24,251,O,X,4,과거 PER 극단치 검증 필요
+EVER,EverQuote,USD,34,2026-09-30,90,33,roic,2026-12-28,252,O,X,0,최신 TTM 일부 미산출
+NSSC,NAPCO Security Technologies,USD,40,2026-09-30,90,35,"cfo,capex,fcf,roic",2026-12-28,252,O,O,0,최신 TTM 일부 미산출
+HBNC,Horizon Bancorp,USD,40,2026-09-30,90,0,,2026-12-28,252,O,O,0,
+HRTG,Heritage Insurance Holdings,USD,40,2026-09-30,90,33,,2026-12-28,252,O,O,3,과거 PER 극단치 검증 필요
+SENEA,Seneca Foods (Class A),USD,40,2026-09-26,94,25,"netIncome,cfo,capex,fcf,roe,roic",2026-12-28,252,X,X,0,최신 TTM 일부 미산출
+KRT,Karat Packaging,USD,23,2026-09-30,90,23,,2026-12-28,252,O,O,0,
+DAKT,Daktronics,USD,40,2026-10-31,59,39,"netIncome,cfo,capex,fcf,roe,roic",2026-12-28,252,X,O,6,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+ODC,Oil-Dri Corporation of America,USD,40,2026-07-31,151,39,roic,2026-12-28,252,X,O,0,최신 TTM 일부 미산출
+REPX,Riley Exploration Permian,USD,40,2026-09-30,90,0,"capex,fcf",2026-12-28,252,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+RIGL,Rigel Pharmaceuticals,USD,40,2026-09-30,90,19,"capex,fcf,roic",2026-12-28,252,O,X,0,최신 TTM 일부 미산출
+FUBO,FuboTV,USD,40,2026-09-30,90,26,roic,2026-12-28,252,X,X,0,최신 TTM 일부 미산출
+RCBC,River City Bank,,0,,,0,"netIncome,cfo,capex,fcf,roe",2026-12-28,252,X,X,0,재무 데이터 없음; 최신 TTM 일부 미산출
+OSPN,OneSpan,USD,40,2026-09-30,90,34,roic,2026-12-28,252,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+PAYS,Paysign,USD,40,2026-09-30,90,36,roic,2026-12-28,252,O,O,5,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+PXED,Phoenix Education Partners,USD,4,2026-08-31,120,4,"roe,roic",2026-12-28,252,O,X,0,최신 TTM 일부 미산출
+CLMB,Climb Global Solutions,USD,40,2026-09-30,90,13,"capex,fcf,roic",2026-12-28,252,X,O,0,최신 TTM 일부 미산출
+NRDS,NerdWallet,USD,20,2026-09-30,90,19,roic,2026-12-28,252,O,X,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+ROOT,Root,USD,25,2026-09-30,90,18,"capex,fcf",2026-12-28,252,O,X,1,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+APEI,American Public Education,USD,40,2026-09-30,90,39,,2026-12-28,252,O,O,0,
+CASS,Cass Information Systems,USD,40,2026-09-30,90,0,roic,2026-12-28,252,O,O,0,최신 TTM 일부 미산출
+JBSS,John B. Sanfilippo & Son,USD,40,2026-09-24,96,30,"netIncome,cfo,capex,fcf,roe,roic",2026-12-28,252,X,O,0,최신 TTM 일부 미산출
+CARE,Carter Bankshares,USD,23,2026-09-30,90,0,,2026-12-28,252,O,O,0,
+ZVRA,Zevra Therapeutics,USD,40,2026-09-30,90,27,,2026-12-28,252,O,X,0,
+GCBC,Greene County Bancorp,USD,40,2026-09-30,90,0,,2026-12-28,252,O,O,0,
+WEYS,Weyco Group,USD,40,2026-09-30,90,35,roic,2026-12-28,252,O,O,0,최신 TTM 일부 미산출
+IBEX,ibex,USD,17,2026-09-30,90,13,,2026-12-28,252,O,X,0,
+BSVN,Bank7,USD,33,2026-09-30,90,0,,2026-12-28,252,O,O,0,
+OBT,Orange County Bancorp,USD,22,2026-09-30,90,0,,2026-12-28,252,O,O,0,
+KOPN,Kopin,USD,40,2026-09-26,94,38,"capex,fcf,roic",2026-12-28,252,O,X,0,최신 TTM 일부 미산출
+AII,American Integrity Insurance Group,USD,7,2026-09-30,90,0,,2026-12-28,252,O,X,0,
+NRIM,Northrim BanCorp,USD,40,2026-09-30,90,0,,2026-12-28,252,O,O,0,
+SBC,SBC Medical Group Holdings,USD,18,2026-09-30,90,8,,2026-12-28,252,O,X,2,과거 PER 극단치 검증 필요
+PBYI,Puma Biotechnology,USD,40,2026-09-30,90,15,roic,2026-12-28,252,O,X,0,최신 TTM 일부 미산출
+ACIC,American Coastal Insurance,USD,40,2026-09-30,90,35,,2026-12-28,252,O,X,4,과거 PER 극단치 검증 필요
 PBAM,Private Bancorp of America,USD,2,2026-09-30,90,0,"netIncome,cfo,capex,fcf,roe",2026-12-28,252,X,X,0,최신 TTM 일부 미산출
-SD,SandRidge Energy,USD,40,2026-09-30,90,33,roic,2026-12-24,251,O,O,1,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-HBB,Hamilton Beach Brands Holding,USD,36,2026-09-30,90,24,roic,2026-12-24,251,O,O,0,최신 TTM 일부 미산출
+SD,SandRidge Energy,USD,40,2026-09-30,90,33,roic,2026-12-28,252,O,O,1,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+HBB,Hamilton Beach Brands Holding,USD,36,2026-09-30,90,24,roic,2026-12-28,252,O,O,0,최신 TTM 일부 미산출
 PLBC,Plumas Bancorp,USD,40,2026-09-30,90,0,,2026-12-28,252,O,O,0,
-VALU,Value Line,USD,40,2026-07-31,151,25,"netIncome,cfo,capex,fcf,roe,roic",2026-12-24,256,X,X,0,최신 TTM 일부 미산출; 희석주식수·EPS 모두 없음
-CRMD,CorMedix,USD,40,2026-09-30,90,35,roic,2026-12-24,251,O,X,0,최신 TTM 일부 미산출
-AMSF,AMERISAFE,USD,40,2026-09-30,90,0,,2026-12-24,251,O,O,0,
-NVEC,NVE,USD,40,2026-09-30,90,31,roic,2026-12-24,251,O,O,0,최신 TTM 일부 미산출
-MNTN,MNTN,USD,6,2026-09-30,90,0,"capex,fcf,roic",2026-12-24,251,O,X,0,최신 TTM 일부 미산출
-VOXR,Vox Royalty,USD,4,2025-12-31,363,0,"netIncome,cfo,capex,fcf,roe,roic",2026-12-24,251,X,X,0,최근 재무 기준일 지연; 최신 TTM 일부 미산출; 희석주식수·EPS 모두 없음
-TWIN,Twin Disc,USD,40,2026-06-30,182,36,roic,2026-12-24,251,O,O,4,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-CBNA,Chain Bridge Bancorp,USD,9,2026-09-30,90,0,,2026-12-24,251,O,X,0,
-FLXS,Flexsteel Industries,USD,40,2026-06-30,182,39,"netIncome,cfo,capex,fcf,roe,roic",2026-12-24,251,X,O,1,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-IDR,Idaho Strategic Resources,USD,40,2026-09-30,90,25,roic,2026-12-24,251,O,O,0,최신 TTM 일부 미산출
-AXP,American Express,USD,40,2026-09-30,90,0,,2026-12-24,251,O,O,0,
-BAC,Bank of America,USD,40,2026-09-30,90,0,"capex,fcf",2026-12-24,251,O,O,0,최신 TTM 일부 미산출
-CVX,Chevron,USD,40,2026-09-30,90,0,roic,2026-12-24,251,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-OXY,Occidental Petroleum,USD,40,2026-09-30,90,0,roic,2026-12-24,251,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-CB,Chubb,USD,40,2026-09-30,90,0,"capex,fcf",2026-12-24,251,O,O,0,최신 TTM 일부 미산출
-KHC,Kraft Heinz,USD,40,2026-09-26,94,39,roic,2026-12-24,251,X,O,2,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-DVA,DaVita,USD,40,2026-09-30,90,34,roe,2026-12-24,251,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-DAL,Delta Air Lines,USD,40,2026-09-30,90,38,"capex,fcf",2026-12-24,251,O,O,4,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-SIRI,Sirius XM,USD,40,2026-09-30,90,35,,2026-12-24,251,O,O,4,과거 PER 극단치 검증 필요
-VRSN,VeriSign,USD,40,2026-09-30,90,39,"roe,roic",2026-12-24,251,O,O,0,최신 TTM 일부 미산출
-KR,Kroger,USD,40,2026-11-07,52,35,"netIncome,cfo,capex,fcf,roe,roic",2026-12-24,251,X,O,0,최신 TTM 일부 미산출
-LLYVK,Liberty Live Holdings,USD,5,2026-09-30,90,0,"capex,fcf,roe,roic",2026-12-24,251,X,X,0,최신 TTM 일부 미산출
-ALLY,Ally Financial,USD,40,2026-09-30,90,0,"capex,fcf",2026-12-24,251,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-LEN,Lennar,USD,40,2026-08-31,120,21,roic,2026-12-24,251,O,O,0,최신 TTM 일부 미산출
-NYT,The New York Times Company,USD,40,2026-09-30,90,40,roic,2026-12-24,251,O,O,4,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
-COF,Capital One Financial,USD,40,2026-09-30,90,0,,2026-12-24,251,O,O,5,과거 PER 극단치 검증 필요
-LPX,Louisiana-Pacific,USD,40,2026-09-30,90,39,,2026-12-24,251,O,O,4,과거 PER 극단치 검증 필요
-NUE,Nucor,USD,40,2026-10-03,87,0,roic,2026-12-24,251,O,O,0,최신 TTM 일부 미산출
-M,Macy's,USD,40,2026-10-31,59,40,,2026-12-24,251,O,O,4,과거 PER 극단치 검증 필요
-NVR,NVR,USD,40,2026-09-30,90,0,roic,2026-12-24,251,O,O,0,최신 TTM 일부 미산출
-JEF,Jefferies Financial Group,USD,40,2026-08-31,120,0,"cfo,fcf",2026-12-24,251,X,O,2,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+VALU,Value Line,USD,40,2026-07-31,151,25,"netIncome,cfo,capex,fcf,roe,roic",2026-12-28,251,X,X,0,최신 TTM 일부 미산출; 희석주식수·EPS 모두 없음
+CRMD,CorMedix,USD,40,2026-09-30,90,35,roic,2026-12-28,252,O,X,0,최신 TTM 일부 미산출
+AMSF,AMERISAFE,USD,40,2026-09-30,90,0,,2026-12-28,252,O,O,0,
+NVEC,NVE,USD,40,2026-09-30,90,31,roic,2026-12-28,252,O,O,0,최신 TTM 일부 미산출
+MNTN,MNTN,USD,6,2026-09-30,90,0,"capex,fcf,roic",2026-12-28,252,O,X,0,최신 TTM 일부 미산출
+VOXR,Vox Royalty,USD,4,2025-12-31,363,0,"netIncome,cfo,capex,fcf,roe,roic",2026-12-28,252,X,X,0,최근 재무 기준일 지연; 최신 TTM 일부 미산출; 희석주식수·EPS 모두 없음
+TWIN,Twin Disc,USD,40,2026-06-30,182,36,roic,2026-12-28,252,O,O,4,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+CBNA,Chain Bridge Bancorp,USD,9,2026-09-30,90,0,,2026-12-28,252,O,X,0,
+FLXS,Flexsteel Industries,USD,40,2026-06-30,182,39,"netIncome,cfo,capex,fcf,roe,roic",2026-12-28,252,X,O,1,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+IDR,Idaho Strategic Resources,USD,40,2026-09-30,90,25,roic,2026-12-28,252,O,O,0,최신 TTM 일부 미산출
+AXP,American Express,USD,40,2026-09-30,90,0,,2026-12-28,252,O,O,0,
+BAC,Bank of America,USD,40,2026-09-30,90,0,"capex,fcf",2026-12-28,252,O,O,0,최신 TTM 일부 미산출
+CVX,Chevron,USD,40,2026-09-30,90,0,roic,2026-12-28,252,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+OXY,Occidental Petroleum,USD,40,2026-09-30,90,0,roic,2026-12-28,252,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+CB,Chubb,USD,40,2026-09-30,90,0,"capex,fcf",2026-12-28,252,O,O,0,최신 TTM 일부 미산출
+KHC,Kraft Heinz,USD,40,2026-09-26,94,39,roic,2026-12-28,252,X,O,2,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+DVA,DaVita,USD,40,2026-09-30,90,34,roe,2026-12-28,252,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+DAL,Delta Air Lines,USD,40,2026-09-30,90,38,"capex,fcf",2026-12-28,252,O,O,4,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+SIRI,Sirius XM,USD,40,2026-09-30,90,35,,2026-12-28,252,O,O,4,과거 PER 극단치 검증 필요
+VRSN,VeriSign,USD,40,2026-09-30,90,39,"roe,roic",2026-12-28,252,O,O,0,최신 TTM 일부 미산출
+KR,Kroger,USD,40,2026-11-07,52,35,"netIncome,cfo,capex,fcf,roe,roic",2026-12-28,252,X,O,0,최신 TTM 일부 미산출
+LLYVK,Liberty Live Holdings,USD,5,2026-09-30,90,0,"capex,fcf,roe,roic",2026-12-28,252,X,X,0,최신 TTM 일부 미산출
+ALLY,Ally Financial,USD,40,2026-09-30,90,0,"capex,fcf",2026-12-28,252,O,O,3,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+LEN,Lennar,USD,40,2026-08-31,120,21,roic,2026-12-28,252,O,O,0,최신 TTM 일부 미산출
+NYT,The New York Times Company,USD,40,2026-09-30,90,40,roic,2026-12-28,252,O,O,4,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
+COF,Capital One Financial,USD,40,2026-09-30,90,0,,2026-12-28,252,O,O,5,과거 PER 극단치 검증 필요
+LPX,Louisiana-Pacific,USD,40,2026-09-30,90,39,,2026-12-28,252,O,O,4,과거 PER 극단치 검증 필요
+NUE,Nucor,USD,40,2026-10-03,87,0,roic,2026-12-28,252,O,O,0,최신 TTM 일부 미산출
+M,Macy's,USD,40,2026-10-31,59,40,,2026-12-28,252,O,O,4,과거 PER 극단치 검증 필요
+NVR,NVR,USD,40,2026-09-30,90,0,roic,2026-12-28,252,O,O,0,최신 TTM 일부 미산출
+JEF,Jefferies Financial Group,USD,40,2026-08-31,120,0,"cfo,fcf",2026-12-28,252,X,O,2,최신 TTM 일부 미산출; 과거 PER 극단치 검증 필요
